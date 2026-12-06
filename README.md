@@ -12,8 +12,8 @@
 
 ---
 
-🔴 **This repository is PRIVATE and not yet publicly released.** See
-[Open points before publication](#open-points-before-publication) below.
+🟢 **Public since 2026-12-06.** Licensing and attribution are confirmed —
+see [Licensing and attribution](#licensing-and-attribution) below.
 
 ## What this is
 
@@ -72,7 +72,7 @@ Full detail: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 .
 ├── README.md                      this file
 ├── README.fr.md                   French version
-├── LICENSE.md                     what is reusable, and what is not (draft)
+├── LICENSE.md                     what is reusable, and what is not
 ├── CHANGELOG.md                   version history of the badge and its docs
 ├── assets/
 │   └── badge/
@@ -81,26 +81,26 @@ Full detail: [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 └── docs/
     ├── METHODOLOGY.md              how the proof is built
     ├── VERIFICATION_EXAMPLES.md    reproducible verification, step by step
-    ├── ATTRIBUTION_CRITERIA.md     who may display the badge, and how (draft)
+    ├── ATTRIBUTION_CRITERIA.md     who may display the badge, and how
     ├── INTEGRATION.md              README / website / email / document snippets
     ├── LIMITS.md                   what this badge does not establish
     ├── CONTRIBUTING.md             contribution, contestation, misuse reports
     └── REFERENCES.md               single source of truth for every external link
 ```
 
-## Open points before publication
+## Licensing and attribution
 
-- [ ] Confirm the license split in [`LICENSE.md`](LICENSE.md) (documentation
-      vs. badge assets/mark).
-- [ ] Confirm the attribution criteria in
-      [`docs/ATTRIBUTION_CRITERIA.md`](docs/ATTRIBUTION_CRITERIA.md) — this
-      is a business decision, drafted here on technical grounds only.
-- [ ] Decide whether pilots need a written agreement before displaying the
-      badge, or whether holding a valid signed record suffices.
-- [ ] Decide on a public misuse-reporting process (see
-      [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md)).
+Confirmed by NeoMundi, 2026-12-06:
 
-## License
+- Documentation and methodology: **CC BY 4.0**.
+- Verification code examples (`docs/VERIFICATION_EXAMPLES.md`): **Apache
+  License 2.0**, matching the verifier they demonstrate.
+- Badge name and graphic assets: **all rights reserved** — see
+  [`docs/ATTRIBUTION_CRITERIA.md`](docs/ATTRIBUTION_CRITERIA.md) for who
+  may display the badge and under what conditions (a simple written
+  acceptance, the badge never implying regulatory certification, and
+  revocation handled case by case).
+- Suspected misuse: reported via a GitHub issue tagged `misuse` — see
+  [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md#3-reporting-suspected-badge-misuse).
 
-See [`LICENSE.md`](LICENSE.md) — the documentation and the badge mark are
-**not** under the same terms.
+Full detail and reasoning: [`LICENSE.md`](LICENSE.md).
