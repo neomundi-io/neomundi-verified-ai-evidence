@@ -12,8 +12,8 @@
 
 ---
 
-🔴 **Ce dépôt est PRIVÉ et n'est pas encore publié.** Voir
-[Points à arbitrer avant publication](#points-à-arbitrer-avant-publication)
+🟢 **Public depuis le 2026-12-06.** La licence et les critères d'attribution
+sont arbitrés — voir [Licence et attribution](#licence-et-attribution)
 ci-dessous.
 
 ## Ce que c'est
@@ -73,7 +73,7 @@ Détail complet : [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 .
 ├── README.md                      version anglaise
 ├── README.fr.md                   ce fichier
-├── LICENSE.md                     ce qui est réutilisable, et ce qui ne l'est pas (brouillon)
+├── LICENSE.md                     ce qui est réutilisable, et ce qui ne l'est pas
 ├── CHANGELOG.md                   historique des versions du badge et de sa documentation
 ├── assets/
 │   └── badge/
@@ -82,26 +82,26 @@ Détail complet : [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
 └── docs/
     ├── METHODOLOGY.md              comment la preuve est construite
     ├── VERIFICATION_EXAMPLES.md    vérification reproductible, pas à pas
-    ├── ATTRIBUTION_CRITERIA.md     qui peut afficher le badge, et comment (brouillon)
+    ├── ATTRIBUTION_CRITERIA.md     qui peut afficher le badge, et comment
     ├── INTEGRATION.md              extraits README / site / e-mail / document
     ├── LIMITS.md                   ce que ce badge n'établit pas
     ├── CONTRIBUTING.md             contribution, contestation, signalement d'abus
     └── REFERENCES.md               source unique de vérité pour chaque lien externe
 ```
 
-## Points à arbitrer avant publication
+## Licence et attribution
 
-- [ ] Confirmer le partage de licence dans [`LICENSE.md`](LICENSE.md)
-      (documentation vs. signe et actifs du badge).
-- [ ] Confirmer les critères d'attribution dans
-      [`docs/ATTRIBUTION_CRITERIA.md`](docs/ATTRIBUTION_CRITERIA.md) —
-      décision commerciale, rédigée ici sur des bases techniques seulement.
-- [ ] Décider si un pilote doit signer un accord écrit avant d'afficher le
-      badge, ou si détenir un enregistrement signé valide suffit.
-- [ ] Décider d'un processus public de signalement d'abus (voir
-      [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md)).
+Arbitré par NeoMundi, le 2026-12-06 :
 
-## Licence
+- Documentation et méthodologie : **CC BY 4.0**.
+- Exemples de code de vérification (`docs/VERIFICATION_EXAMPLES.md`) :
+  **Apache License 2.0**, cohérent avec le vérificateur qu'ils démontrent.
+- Nom et actifs graphiques du badge : **tous droits réservés** — voir
+  [`docs/ATTRIBUTION_CRITERIA.md`](docs/ATTRIBUTION_CRITERIA.md) pour qui
+  peut afficher le badge et sous quelles conditions (une acceptation écrite
+  simple, le badge ne devant jamais laisser entendre une certification
+  réglementaire, et une révocation traitée au cas par cas).
+- Signalement d'un abus suspecté : via une issue GitHub étiquetée `misuse`
+  — voir [`docs/CONTRIBUTING.md`](docs/CONTRIBUTING.md#3-reporting-suspected-badge-misuse).
 
-Voir [`LICENSE.md`](LICENSE.md) — la documentation et le signe du badge ne
-sont **pas** sous les mêmes conditions.
+Détail complet et justification : [`LICENSE.md`](LICENSE.md).
